@@ -1,4 +1,542 @@
-:root {
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.tanitim {
+    aspect-ratio: 16/9;
+
+    background-image: url("./public/assets/iteration-1/home-banner.png");
+    background-color: #CE2829;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;  
+}
+
+.tanitim-icerik {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    padding-top: 1%;
+}
+
+.tanitim-icerik img {
+    width: 363px;
+    margin-bottom: 20px;
+}
+
+.tanitim-icerik p {
+  color: #FDC913;
+  font-family: 'Satisfy';
+  font-weight: 400;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.tanitim-icerik h1 {
+    color: white;
+    font-family: 'Roboto Condensed';
+    font-size: 86px;
+    font-weight: 300;
+    line-height: 92px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.tanitim-icerik a {
+    background-color: #FDC913;
+    color: #292929;
+    text-decoration: none;
+
+    padding: 0px 50px;
+
+    border-radius: 50px;
+
+    font-family: 'Barlow';
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 56px;
+}
+
+.nav-kategori {
+    background-color: white;
+    padding: 26px 0px;
+}
+.nav-kategori ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    list-style: none;
+}
+
+.nav-kategori li {
+    
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: #292929;
+    font-size: 18px;
+    gap: 8px;
+}
+
+.nav-kategori li img{
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+.nav-kategori a {
+    text-decoration: none;
+    color: #292929;
+    font-family: 'Barlow';
+    font-size: 18px;
+    font-weight: 500;
+}
+
+main {
+    background-color: #FAF7F2;
+    padding: 30px 0;
+}
+
+ .kampanyalar {
+    width: 1072px;
+    max-width: 90%;
+    margin: 30px auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+}
+
+.sol-kampanya-kart, .kampanya-kart {
+    position: relative;
+}
+
+.sol-kampanya-kart img,
+.kampanya-kart img {
+    width: 100%;
+    display: block;
+}
+
+.sag-kampanya-kart {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.kampanya-icerik {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.sol-kampanya-kart .kampanya-icerik h2 {
+    width: 288px;
+    font-family: 'Quattrocento';
+    font-size: 68px;
+    font-weight: 700;
+    line-height: 72px;
+    letter-spacing: 0;
+    color: white;
+}
+
+.kampanya-kart1 .kampanya-icerik {
+    top: 28.5px;
+    left: 32px;
+}
+
+.kampanya-kart1 .kampanya-icerik h2 {
+    width: 182px;
+    color: white;
+    font-family: 'Barlow';
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 44.27px;
+    letter-spacing: 0;
+    padding: 0;
+    margin-bottom: 10px;
+}
+.kampanya-kart2 .kampanya-icerik {
+    top: 20px;
+    left: 20px;
+}
+
+.kampanya-kart2 .kampanya-icerik h2 {
+    font-family: 'Barlow', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 44.27px;
+    color: #CE2829;
+    padding: 0;
+    margin: 0;
+}
+
+.kampanya-kart2 .kampanya-icerik p {
+    font-family: 'Barlow', sans-serif;
+    font-size: 20px;
+    color: #292929;
+    margin: 0 0 15px 0;
+}
+
+.kampanya-icerik p {
+    color: white;
+    font-family: 'Barlow';
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.kampanya-icerik a {
+    display: inline-block;
+    background-color: white;
+    color: #CE2829;
+    text-decoration: none;
+    font-family: 'Barlow';
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+.ürünler {
+    width: 920px;
+    max-width: 90%;
+    margin: 25px auto 0;
+}
+.ürün-baslik {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.ürün-baslik p {
+    font-family: 'Satisfy';
+    color: #CE2829;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.ürün-baslik h2 {
+    font-family: 'Barlow';
+    font-size: 36px;
+    color: #292929;
+}
+
+.ürün-kategorileri {
+    margin-bottom: 20px;
+}
+
+.ürün-kategorileri ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+.ürün-kategorileri a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Barlow';
+    font-size: 18px;
+    gap: 10px;
+
+    text-decoration: none;
+    color: #292929;
+    background-color: white;
+
+    padding: 8px 12px;
+    border-radius: 25px;
+    
+}
+
+.ürün-kategorileri img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    display: block;
+}
+
+.ürün-liste {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin: 30px auto;
+}
+
+.ürün-kart { 
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.ürün-kart img {
+    width: 100%;
+    display: block;
+}
+
+
+.ürün-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    gap: 10px;
+}
+
+.ürün-info strong {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+footer {
+    background-color: #191919;
+    color: white;
+    margin-top: 30px;
+}
+
+.footer-bolum {
+    width: 920px;
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 40px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-iletisim {
+    width: 30%;
+}
+
+.footer-logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 25px;
+}
+
+.iletisim-bilgi {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.iletisim-bilgi img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.iletisim-bilgi p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.footer-menu {
+    width: 30%;
+}
+
+.footer-menu h3,
+.footer-instagram h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.footer-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-menu li {
+    margin-bottom: 12px;
+}
+
+.footer-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.footer-instagram {
+    width: 30%;
+}
+
+.instagram-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.instagram-images img {
+    width: 100%;
+    height: 65px;
+    object-fit: cover;
+    display: block;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333333;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px max(5%, calc((100% - 920px) / 2));
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 12px;
+}
+
+.footer-bottom img {
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    .tanitim {
+        aspect-ratio: auto;
+        min-height: 600px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .tanitim-icerik {
+        padding: 35px 15px;
+    }
+
+    .tanitim-icerik img {
+        width: 230px;
+        max-width: 85%;
+    }
+
+    .tanitim-icerik p {
+        font-size: 26px;
+    }
+
+    .tanitim-icerik h1 {
+        font-size: 44px;
+        line-height: 1.1;
+        letter-spacing: 0;
+    }
+
+    .nav-kategori ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    .kampanyalar {
+        width: 92%;
+        max-width: none;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .sag-kampanya-kart {
+        gap: 15px;
+    }
+
+    .kampanya-icerik {
+        top: 15px;
+        left: 15px;
+    }
+
+    .sol-kampanya-kart .kampanya-icerik h2 {
+        font-size: 40px;
+        line-height: 1.1;
+    }
+
+    .kampanya-kart1 .kampanya-icerik h2 {
+        font-size: 25px;
+        line-height: 1.2;
+    }
+
+    .kampanya-kart2 .kampanya-icerik h2 {
+        font-size: 25px;
+        line-height: 1.2;
+    }
+
+    .kampanya-kart2 .kampanya-icerik p {
+        font-size: 15px;
+    }
+
+    .ürün-baslik {
+        padding: 0 15px;
+    }
+
+    .ürün-baslik h2 {
+        font-size: 26px;
+    }
+
+    .ürün-kategorileri ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 0 10px;
+    }
+
+    .ürün-liste {
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+        padding: 0 15px;
+    }
+
+    .ürün-kart {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .footer-bolum {
+        width: 90%;
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .footer-iletisim,
+    .footer-menu,
+    .footer-instagram {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        padding: 20px 5%;
+    }
+
+}
+
+
+/* :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
@@ -95,3 +633,4 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+*/
